@@ -281,7 +281,8 @@ public class MainActivity extends AppCompatActivity {
 ```
 
 ## OUTPUT
-<img width="1920" height="1080" alt="mui6 1" src="https://github.com/user-attachments/assets/3ccb5968-3209-4443-9166-a6487ffda86b" />
+<img width="1647" height="928" alt="image" src="https://github.com/user-attachments/assets/511aa821-87a7-46e7-a012-3c1244845e7c" />
+
 <img width="1920" height="1080" alt="mui6 2" src="https://github.com/user-attachments/assets/7c75d11f-67de-4050-a674-fcae3738f809" />
 <img width="1920" height="1080" alt="mui6 3" src="https://github.com/user-attachments/assets/0f7f7c51-7e48-4344-bc37-911e00cf9ac2" />
 <img width="1920" height="1080" alt="mui6 4" src="https://github.com/user-attachments/assets/37e08389-3dd3-4f98-a659-c591b80ad78e" />
